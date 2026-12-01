@@ -15,7 +15,7 @@ calcular scores de riscos, classificar o nível de severidade e resgistrar o his
 *  **Visualização de Dados:** Gráficos nativos do Streamlit / Plotly
 *  **Controle de Dados:** Ficheiros CSV para auditoria e logs
 
-*  ---
+  ---
 
 *  # Estrutura de Pastas do Projeto
 
