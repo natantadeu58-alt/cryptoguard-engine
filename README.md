@@ -55,4 +55,7 @@ calcular scores de riscos, classificar o nível de severidade e resgistrar o his
 
   *   Auditoria e Exportação: Registro automático de todas as inspeções num relatório em formato CSV (relatorio_auditoria_soc.csv).
 
-  *  # *Desenvolvido por Natan* Projeto profissional desenvolvido para monitorização de segurança em ambiente SOC.
+ ## **Autor**
+
+**Natan Tadeu dos Santos Coelho**
+Estudante de Engenharia de Software e Cybersecurity | Futuro Engenheiro de Segurança Cibernética
