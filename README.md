@@ -1,9 +1,6 @@
 # CryptoAnomalyDetector - SOC Dashboard
 
-Um painel de monitorização e segurança (SOC) desenvolvido em **Python** e 
-**Streamlit** para a detecção e análise em tempo real de anomalias e transações 
-suspeitas de criptomoedas. O sistema utiliza um motor de intelegência artifial/machine learning para 
-calcular scores de riscos, classificar o nível de severidade e resgistrar o histórico de auditoria 
+Painel desenvolvido em Python e Streamlit para detectar e analisar, em tempo real, transações suspeitas de criptomoedas. Usa IA/machine learning para calcular o risco, classificar a severidade e registrar o histórico de auditoria.
 
 ---
 
